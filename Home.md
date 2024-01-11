@@ -9,3 +9,20 @@ RAM | 4 GB
 Ytimet | 2
 Levytila | 100 GB
 Verkko | NAT
+
+## Käyttöjärjestelmä
+Käyttöjärjestelmänä on Windows 10 pro 22H2. Asennusmedia löytyy Rasekon verkosta seuraavasta polusta:
+
+`\\10.66.0.162\image` Kirjautuminen tehdään käyttäjätunnuksella `fileread` ja salasana `Q2werty`
+
+Virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nimellä, esim. `MiikkaK`
+
+## Sovellukset
+
+Virtuaalikoneeseen asennettiin seuraavat sovellukset:
+
+| Sovellus | Käyttötarkoitus | Latausosoite |
+|---|---|---|
+ShareX | Kuvaruutukaappaus ja kuvien editointi | `https://getsharex.com/`
+Draw.io Desktop | Kaavioiden piirto-ohjelma | `https://github.com/jgraph/drawio-desktop`
+Github Desktop | Työpöytäsovellus versionhallintaan | `https://desktop.github.com/`
