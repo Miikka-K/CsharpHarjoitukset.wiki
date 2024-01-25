@@ -17,6 +17,7 @@ Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ova
 | Englanti | Suomi | Käyttötarkoitus
 |---|---|---|
 int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa, esim. 5
+long | kokonaisluku 64 bittiä, mukana etumerkki | 
 char | kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
 string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Mika" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim. 'Mika "Kyylä" Vainio' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Mika's favourite language is Python"
 | bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
@@ -25,3 +26,5 @@ float | perustarkkuuden liukuluku | tarkkuus max 9 numeroa
 double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 
 > :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
+
+Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
